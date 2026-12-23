@@ -155,7 +155,7 @@
         <text x="135" y="79" class="subtitle">rate</text><text x="225" y="79" class="rate value">812</text>
     </g>
     <g class="item" style="animation-delay: 400ms">
-        <text x="135" y="99" class="subtitle">solved</text><text x="225" y="99" class="solved value">242</text>
+        <text x="135" y="99" class="subtitle">solved</text><text x="225" y="99" class="solved value">243</text>
     </g>
     <g class="item" style="animation-delay: 600ms">
         <text x="135" y="119" class="subtitle">class</text><text x="225" y="119" class="class value">3</text>
